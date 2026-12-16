@@ -1,0 +1,15 @@
+# Dialog box and shadow colors
+screen_color = (BLACK, YELLOW, OFF)
+shadow_color = (BLACK, BLACK, OFF)
+
+# Dialog box color, title, and border
+dialog_color = (BLACK, WHITE, OFF)
+title_color = (BLACK, WHITE, OFF)
+border_color = (WHITE, WHITE, OFF)
+
+# Menu colors (active item and selected item)
+item_selected_color = (BLACK, YELLOW, OFF)
+
+# Button colors
+button_active_color = (BLACK, YELLOW, OFF)
+button_inactive_color = (BLACK, YELLOW, OFF)
